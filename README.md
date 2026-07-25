@@ -1,16 +1,17 @@
-# weather_app_task
+# Weather App 🌤️
 
-A new Flutter project.
+A Flutter application that fetches and displays real-time weather information for any city, built with Cubit (BLoC) state management.
 
-## Getting Started
+## Features
 
-This project is a starting point for a Flutter application.
+- 🔍 Search weather by city name
+- 🌡️ Displays temperature, condition, and weather icon
+- ⚡ Cubit-based state management (Loading / Loaded / Error states)
+- 📴 Offline support — caches previously searched cities and shows cached data when there's no internet connection
+- 📱 Responsive design — adapts layout for mobile and larger/tablet screens
+- 🎨 Dynamic animated background that shifts color based on current weather condition
+- ⚠️ Error handling for invalid city names and network failures
 
-A few resources to get you started if this is your first Flutter project:
+## Architecture
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+The project follows a layered structure separating concerns:
